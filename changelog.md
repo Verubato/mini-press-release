@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.7.11
+
+Updated for patch 12.1.5.
+
 ## 2.7.10
 
 Fixed WoW Forever support.

@@ -1,9 +1,9 @@
-## Interface: 120105, 120100, 16001, 50504, 40402, 38002, 38000, 30405, 20506, 11509
+## Interface: 120107, 120105, 120100, 16001, 50504, 40402, 38002, 38000, 30405, 20506, 11509
 ## Title: MiniPressRelease
 ## Notes: Makes key presses and mouse clicks invoke actions on both down and up.
 ## Category: Mini
 ## Author: Verz
-## Version: 2.7.11
+## Version: 2.7.12
 ## IconTexture: Interface\AddOns\MiniPressRelease\Icon.blp
 ## SavedVariablesPerCharacter: MiniPressReleaseCharDB
 ## OptionalDeps: Bartender4
